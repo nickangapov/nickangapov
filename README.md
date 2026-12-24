@@ -40,7 +40,7 @@ I enjoy transforming ideas into interactive digital products and continuously im
   <img src="https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
   <img src="https://img.shields.io/badge/React_Router-000000.svg?style=for-the-badge&logo=reactrouter&logoColor=CA4245" />
   <img src="https://img.shields.io/badge/Zod-3E67B1.svg?style=for-the-badge&logo=zod&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vitest-6E9F18.svg?style=for-the-badge&logo=vitest&logoColor=FCC72B" />
+  <img src="https://img.shields.io/badge/Vitest-6E9F18.svg?style=for-the-badge&logo=vitest&logoColor=FCC72B" /><br />
   <img src="https://img.shields.io/badge/React_Testing_Library-000000?style=for-the-badge&logo=testinglibrary&logoColor=E33332" />
 </p>
 
